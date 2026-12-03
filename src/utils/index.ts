@@ -5,3 +5,4 @@ export { wait } from "./wait";
 export { singleFileUpload, multipleFileUpload, serveFile } from "./upload";
 export type { UploadFile } from "./upload";
 export { logger } from "./logger";
+export { hashPassword, comparePassword } from "./bcrypt";
